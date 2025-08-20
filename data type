@@ -1,0 +1,12 @@
+#include<stdio.h>
+#include<conio.h>
+void main(){
+clrscr();
+int a=12
+float b=21.4
+char c='p'
+printf("\n %d",a);
+printf(\n %f,f);
+printf(\n %c,c);
+getch();
+}
